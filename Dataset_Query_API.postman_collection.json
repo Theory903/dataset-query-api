@@ -1,0 +1,162 @@
+{
+    "info": {
+        "_postman_id": "78a1a367-fe77-4cf8-a92c-cb0ff95db7ba",
+        "name": "Dataset Query API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Insert Record 1",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": 1,\n    \"name\": \"John Doe\",\n    \"age\": 30,\n    \"department\": \"Engineering\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8080/api/dataset/employee_dataset/record",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080",
+                    "path": [
+                        "api",
+                        "dataset",
+                        "employee_dataset",
+                        "record"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Insert Record 2",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": 2,\n    \"name\": \"Jane Smith\",\n    \"age\": 25,\n    \"department\": \"Engineering\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8080/api/dataset/employee_dataset/record",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080",
+                    "path": [
+                        "api",
+                        "dataset",
+                        "employee_dataset",
+                        "record"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Insert Record 3",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"id\": 3,\n    \"name\": \"Alice Brown\",\n    \"age\": 28,\n    \"department\": \"Marketing\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8080/api/dataset/employee_dataset/record",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080",
+                    "path": [
+                        "api",
+                        "dataset",
+                        "employee_dataset",
+                        "record"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Query dataset (Group By)",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/api/dataset/employee_dataset/query?groupBy=department",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080",
+                    "path": [
+                        "api",
+                        "dataset",
+                        "employee_dataset",
+                        "query"
+                    ],
+                    "query": [
+                        {
+                            "key": "groupBy",
+                            "value": "department"
+                        }
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Query dataset (Sort By)",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8080/api/dataset/employee_dataset/query?sortBy=age&order=asc",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080",
+                    "path": [
+                        "api",
+                        "dataset",
+                        "employee_dataset",
+                        "query"
+                    ],
+                    "query": [
+                        {
+                            "key": "sortBy",
+                            "value": "age"
+                        },
+                        {
+                            "key": "order",
+                            "value": "asc"
+                        }
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}
